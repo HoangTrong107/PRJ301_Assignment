@@ -22,7 +22,7 @@ public abstract class DBContext<T extends BaseModel> {
         try {
             String user = "sa";
             String pass = "sa";
-            String url = "jdbc:sqlserver://DESKTOP-4I43H9G:1433;databaseName=FA25_Assignment; encrypt=true;trustServerCertificate=true;";
+            String url = "jdbc:sqlserver://DESKTOP-4I43H9G:1433;databaseName= FALL25_Assignment; encrypt=true;trustServerCertificate=true;";
             Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
             connection = DriverManager.getConnection(url, user, pass);
         } catch (ClassNotFoundException ex) {
